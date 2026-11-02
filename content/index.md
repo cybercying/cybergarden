@@ -1,9 +1,11 @@
 ---
 created: 2026-09-30T06:12
-updated: 2026-10-21T09:05
+updated: 2026-11-01T19:44
 title: Welcome to cyberGarden
 ---
 ## Essays
+### November, 2026
+- [[01_Symphony of Interrupters|The Symphony of Interrupters: Chaotic Windows Media Control and Polyglot Sovereignty]]
 ### October, 2026
 - [[06-Migrated to Cloudflare|Escaping the Legacy Web Host: Why I Finally Migrated My Domain From Bluehost to Cloudflare]]
 - [[04-Myth of Modern Tooling|The Myth of Modern Tooling, Planned Obsolescence, and Why I Settled on Rust]]
