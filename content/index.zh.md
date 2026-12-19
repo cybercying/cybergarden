@@ -1,9 +1,13 @@
 ---
 created: 2026-09-30T06:12
-updated: 2026-10-12T08:38
+updated: 2026-12-19T14:59
 title: 歡迎光臨我的祕密花園cyberGarden
 ---
 ## 中文版短文
+### 2026年12月
+- [[01-Two Days With OpenIDEA.zh|試用 OpenIDEA 兩天：當 AI 軟體複製品不再像「垃圾」]]
+### 2026年11月
+- [[01_Symphony of Interrupters|The Symphony of Interrupters: Chaotic Windows Media Control and Polyglot Sovereignty]]
 ### 2026年10月
 - [[05-Input Method Software.zh|從輸入法之爭看軟體生態：技術信任、商業壟斷與獨立開發者的宿命]]
 - [[04-Myth of Modern Tooling.zh|現代工具的迷思、計畫性報廢，與我選擇 Rust 的理由]]

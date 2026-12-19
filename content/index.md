@@ -1,9 +1,12 @@
 ---
 created: 2026-09-30T06:12
-updated: 2026-11-01T19:44
+updated: 2026-12-19T14:50
 title: Welcome to cyberGarden
 ---
 ## Essays
+
+### December, 2026
+- [[01-Two Days With OpenIDEA|Two Days with OpenIDEA: When AI Software Clone Stops Looking Like Slop]]
 ### November, 2026
 - [[01_Symphony of Interrupters|The Symphony of Interrupters: Chaotic Windows Media Control and Polyglot Sovereignty]]
 ### October, 2026
