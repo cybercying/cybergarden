@@ -1,9 +1,14 @@
 ---
 created: 2026-09-30T06:12
-updated: 2026-10-05T06:03
+updated: 2026-12-19T19:10
 title: cyberGardenへようこそ
 ---
 ## エッセイ
+
+### 2026年12月
+- [[01-Two Days With OpenIDEA.ja|OpenIDEA と過ごした2日間：AI ソフトウェアのクローンが「スロップ」に見えなくなるとき]]
+### 2026年11月
+- [[01_Symphony of Interrupters|The Symphony of Interrupters: Chaotic Windows Media Control and Polyglot Sovereignty]]
 ### 2026年10月
 - [[03-Trail of Tears.ja|大いなる囲い：なぜ歴史上の「涙の道」は繰り返されるのか]]
 - [[02-AI Trojan Horse|The Trojan Horse in Your API: How 'Agentic Architecture' Steals Your Domain Know-How]]
